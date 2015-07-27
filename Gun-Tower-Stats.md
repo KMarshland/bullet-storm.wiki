@@ -1,5 +1,3 @@
-Welcome to the bullet-storm wiki!
-
 Gun Tower 
    
 minDamage: 5  
