@@ -24,7 +24,7 @@ Troop Stat List
 Trap Stat List  
 - minDamage (least amount of damage that can be dealt)  
 - maxDamage (largest amount of damage that can be dealt)  
-- frequency (how many seconds min. between uses)  
+- frequency (ON MULTIPLE-USE TRAPS, how many seconds min. between uses)  
 - burstLength (ON A FEW TRAPS, how long it can keep being used)  
 - price (how much it costs)  
 - level (how high-tech it is)  
