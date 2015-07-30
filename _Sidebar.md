@@ -9,7 +9,7 @@ Tower Stat List:
 - level (how high-tech it is)  
 - (any special abilities)  
   
-Troop Stat List  
+Troop/Vehicle Stat List  
 - health (how many hits it can take)  
 - speed (how fast it moves in, maybe in range/second?)  
 - minDamage (least amount of damage that can be dealt)  
