@@ -7,7 +7,7 @@ range: 45
 price: 55  
 level: 1  
   
-Pay 10 money to use Antimatter Blaster once  
+Pay 12 money to use Antimatter Blaster once  
   
 (Level 1 is free)  
 Pay 5 money to unlock Level 2 Towers, Troops, and Traps  
